@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1024">
+    <title>BLOCK RUN ULTIMATE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="lobby">
+        <h1>BLOCK RUN</h1>
+        <div id="level-buttons"></div>
+        <button id="start-btn" onclick="startGame()">START GAME</button>
+        <button class="nav-btn" onclick="location.reload()">RELOAD APP</button>
+    </div>
+
+    <div id="game-container" style="display: none;">
+        <div id="bg-dots"></div>
+        <div id="pause-overlay" style="display:none;">
+            <h1>PAUSED</h1>
+            <p>Klik/Tap untuk Lanjut</p>
+        </div>
+        <div id="ui-layer">
+            <div id="score">0</div>
+            <button class="nav-btn" onclick="location.reload()">RELOAD</button>
+        </div>
+        <div id="block"></div>
+        <div id="cactus-group">
+            <div class="cactus show"></div>
+            <div class="cactus" id="c2"></div>
+            <div class="cactus" id="c3"></div>
+        </div>
+        <div id="bird"></div>
+    </div>
+
+    <div id="game-over-screen" style="display:none;">
+        <h1>GAME OVER</h1>
+        <button id="restart-btn" onclick="location.reload()">RESTART</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
